@@ -1,0 +1,8 @@
+{
+  "name": "MedPulse Hospital Management System",
+  "description": "A comprehensive React-based hospital management solution featuring role-based dashboards for Patients, Doctors, and Admins, appointment scheduling, medical records management, and real-time analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
